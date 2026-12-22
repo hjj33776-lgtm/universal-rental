@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+  @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+  *{box-sizing:border-box;margin:0}
+  body{width:1200px;height:630px;font-family:"Pretendard Variable",Pretendard,sans-serif;background:#F5F2EC;overflow:hidden;-webkit-font-smoothing:antialiased}
+  .frame{position:relative;width:1200px;height:630px;padding:46px 52px;display:flex;gap:34px;align-items:center;
+    background:
+      radial-gradient(70% 90% at 96% 0%,rgba(14,143,130,.16),transparent 58%),
+      radial-gradient(60% 80% at 0% 100%,rgba(201,134,26,.16),transparent 60%),
+      linear-gradient(160deg,#FFFFFF 0%,#FBF8F1 55%,#EAF4F1 100%)}
+  .frame:after{content:"";position:absolute;left:8%;right:8%;top:0;height:3px;background:linear-gradient(90deg,transparent,#0E8F82,#C9861A,transparent)}
+  .left{position:relative;z-index:1;width:640px;flex:none;min-width:0}
+  .brand{display:flex;align-items:center;gap:13px;margin-bottom:22px}
+  .brand b{color:#1B2523;font-size:25px;font-weight:800;letter-spacing:-.02em}
+  .brand i{display:block;font-style:normal;color:#74847F;font-size:12.5px;font-weight:700;letter-spacing:.14em;margin-top:2px}
+  .badge{display:inline-block;margin-bottom:14px;padding:7px 14px;border-radius:999px;background:#FFF3DC;border:1px solid rgba(201,134,26,.45);color:#8A5A0C;font-size:14.5px;font-weight:760}
+  h1{color:#1B2523;font-size:45px;line-height:1.17;font-weight:840;letter-spacing:-.04em;white-space:nowrap}
+  h1 em{font-style:normal;background:linear-gradient(100deg,#0E8F82,#0A6A60 55%,#C9861A);-webkit-background-clip:text;background-clip:text;color:transparent}
+  p.lede{margin-top:16px;color:#4B5B58;font-size:18.5px;line-height:1.52;font-weight:520;letter-spacing:-.015em;max-width:600px}
+  p.lede b{color:#1B2523;font-weight:720}
+  ul{display:flex;gap:8px;margin-top:22px;padding:0;list-style:none;flex-wrap:wrap}
+  li{color:#33423F;font-size:14px;font-weight:680;padding:8px 13px;border-radius:999px;background:#fff;border:1px solid rgba(27,37,35,.13)}
+  .foot{margin-top:20px;color:#74847F;font-size:11.8px;font-weight:560}
+  .right{position:relative;z-index:1;flex:1;min-width:0;display:flex;flex-direction:column;gap:11px}
+  .verdict{border-radius:24px;padding:20px 22px;color:#E4F8F2;background:radial-gradient(110% 120% at 88% 0%,rgba(111,224,206,.30),transparent 56%),linear-gradient(155deg,#1B3A34 0%,#0E211E 58%,#07110F 100%);border:1px solid rgba(111,224,206,.36);box-shadow:0 30px 60px -40px rgba(7,17,15,.75)}
+  .verdict small{display:block;color:#A8F4E4;font-size:12px;font-weight:740;letter-spacing:.06em;margin-bottom:4px}
+  .verdict b{display:block;color:#fff;font-size:36px;font-weight:840;letter-spacing:-.035em;line-height:1.15}
+  .verdict span{display:block;margin-top:6px;color:#BFD8D2;font-size:13.2px;line-height:1.5;font-weight:540}
+  .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+  .kpi{background:#fff;border:1px solid rgba(27,37,35,.10);border-radius:16px;padding:12px 13px;box-shadow:0 10px 24px -18px rgba(27,37,35,.35)}
+  .kpi i{display:block;font-style:normal;font-size:10.6px;font-weight:680;color:#74847F}
+  .kpi b{display:block;margin-top:3px;font-size:17px;font-weight:820;color:#1B2523;letter-spacing:-.03em}
+  .kpi.w{background:#FFFAEF;border-color:rgba(201,134,26,.32)} .kpi.w b{color:#8A5A0C}
+  .kpi.h{background:#F0FAF7;border-color:rgba(14,143,130,.30)} .kpi.h b{color:#0A6A60}
+  .doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+  .door{background:#fff;border:1px solid rgba(27,37,35,.10);border-radius:16px;padding:12px 13px;box-shadow:0 10px 24px -18px rgba(27,37,35,.35)}
+  .door i{display:block;font-style:normal;font-size:10.6px;font-weight:680;color:#74847F}
+  .door b{display:block;margin-top:3px;font-size:19px;font-weight:840;letter-spacing:-.03em}
+  .door span{display:block;font-size:10.6px;color:#74847F;font-weight:600;margin-top:1px}
+  .door.ok{background:#F0FAF7;border-color:rgba(14,143,130,.34)} .door.ok b{color:#0A6A60}
+  .door.no{background:#FFF7F4;border-color:rgba(201,80,47,.28)} .door.no b{color:#A23E20}
+  .door.am{background:#FFFAEF;border-color:rgba(201,134,26,.34)} .door.am b{color:#8A5A0C}
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="left">
+    <div class="brand">
+      <svg viewBox="0 0 40 40" width="46" height="46" aria-hidden="true"><defs><linearGradient id="ogb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#28332F"/><stop offset="1" stop-color="#101715"/></linearGradient><linearGradient id="ogg" gradientUnits="userSpaceOnUse" x1="6" y1="6" x2="34" y2="34"><stop offset="0" stop-color="#EAF6F1"/><stop offset="1" stop-color="#57D2C1"/></linearGradient></defs><rect width="40" height="40" rx="11.5" fill="url(#ogb)"/><path d="M17.1 30.4v-9.9a2.95 2.95 0 0 1 5.9 0v9.9z" fill="url(#ogg)" fill-opacity=".22"/><path d="M11.2 30.4V21.4a2.7 2.7 0 0 1 5.4 0v9" fill="none" stroke="url(#ogg)" stroke-width="1.55" stroke-linecap="round" stroke-opacity=".85"/><path d="M16.9 30.4V16.3a3.15 3.15 0 0 1 6.3 0v14.1" fill="none" stroke="url(#ogg)" stroke-width="1.9" stroke-linecap="round"/><path d="M23.4 30.4V21.4a2.7 2.7 0 0 1 5.4 0v9" fill="none" stroke="url(#ogg)" stroke-width="1.55" stroke-linecap="round" stroke-opacity=".85"/><circle cx="20.05" cy="21.4" r="1.45" fill="#F2C879"/><path d="M20.05 22.7v4.1" stroke="#F2C879" stroke-width="1.9" stroke-linecap="round"/><path d="M9.6 30.9h20.8" stroke="#F2C879" stroke-width="2" stroke-linecap="round"/></svg>
+      <div><b>보편문턱</b><i>RENTAL THRESHOLD</i></div>
+    </div>
+    <div class="badge">2027 보편형 공공임대 · 2026-12-22 확정</div>
+    <h1>내 소득·자산으로,<br><em>공공임대 세 문</em> 판정</h1>
+    <p class="lede"><b>가구원 수 · 월 소득 · 총자산</b> 세 가지만 넣으면 보편형 공공임대(200%·5.1억) · 통합공공임대(150%·3.45억) · LH 3개월 이상 공실(5.7만호) 세 문을 바로 판정.</p>
+    <ul>
+      <li>보편형 소득 200% 이하</li>
+      <li>자산 5억 1,000만원 (2026 기준)</li>
+      <li>임대료 80·85·90%</li>
+      <li>거주 8년 + 자녀 4년</li>
+      <li>청년 50% 우선</li>
+    </ul>
+    <p class="foot">보건복지부고시 제2026-157호 · 2026-12-22 국무회의 「2027 경제정책방향」·「3대 민생 프로젝트」 · 확인일 2026-12-22 · 참고용</p>
+  </div>
+  <div class="right">
+    <div class="verdict">
+      <small>예시 · 4인 · 월 1,100만원 · 총자산 4억원 · 무주택</small>
+      <b>보편형 문이 열려요</b>
+      <span>소득 200% 선까지 286만원 여유 · 자산 5.1억 선까지 1억 1,000만원 여유 · 입주는 추첨</span>
+    </div>
+    <div class="doors">
+      <div class="door ok"><i>① 보편형 · 2027</i><b>가능</b><span>200% · 5.1억</span></div>
+      <div class="door no"><i>② 통합공공임대</i><b>초과</b><span>150% · 3.45억</span></div>
+      <div class="door am"><i>③ LH 공실</i><b>가능</b><span>1월 중순 모집</span></div>
+    </div>
+    <div class="kpis">
+      <div class="kpi h"><i>2027 200% 선</i><b>1,386만원</b></div>
+      <div class="kpi"><i>150% 선</i><b>1,039만원</b></div>
+      <div class="kpi w"><i>내 임대료율</i><b>90% · 90만원</b></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

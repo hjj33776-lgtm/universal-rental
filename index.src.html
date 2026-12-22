@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>보편문턱 — 2027 보편형 공공임대·통합공공임대·LH 공실 3문 판정기</title>
+<meta name="description" content="2027 보편형 공공임대(소득 중위 200% 이하·자산 5억 1,000만원(2026 기준)·임대료 80~90%·거주 8년+자녀 1인당 4년 최대 20년·청년 50% 우선)와 현행 통합공공임대(150%·총자산 3억 4,500만원), LH 3개월 이상 공실 5만 7,000호 무자격 모집을 가구원 수·월 소득·총자산 세 입력으로 바로 판정. 미성년 자녀·청년·맞벌이 신혼 옵션으로 내 임대료율과 예상 월세, 거주기간까지 계산. 확인일 2026-12-22.">
+<link rel="canonical" href="__SITE_URL__">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0C1715">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="보편문턱 RENTAL THRESHOLD">
+<meta property="og:title" content="보편문턱 — 2027 보편형 공공임대, 내 소득·자산으로 문이 열릴까">
+<meta property="og:description" content="가구원 수·월 소득·총자산 세 가지만 넣으면 ① 보편형 공공임대(2027) ② 통합공공임대(현행) ③ LH 3개월 이상 공실 무자격 모집까지 세 문을 바로 판정. 내 임대료율·거주기간까지.">
+<meta property="og:url" content="__SITE_URL__">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="__SITE_URL__assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="보편문턱 — 2027 보편형 공공임대 3문 판정기">
+<meta name="twitter:description" content="보편형 200%·5.1억, 통합공공임대 150%·3.45억, LH 공실 5.7만호 무자격. 세 입력으로 3문 판정 + 내 임대료율·거주기간.">
+<meta name="twitter:image" content="__SITE_URL__assets/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style id="app-css">__APP_CSS__</style>
+<style id="pf-mate">__PF_MATE_CSS__</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"보편문턱 — 2027 보편형 공공임대·통합공공임대·LH 공실 3문 판정기","url":"__SITE_URL__","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"2026-12-22 국무회의 「2027년 경제정책방향」·「3대 민생 프로젝트(주거 안심)」에서 확정된 보편형 공공임대 입주 기준(기준 중위소득 200% 이하, 자산 5억 1,000만원 이하(2026 기준), 임대료 시세 80~90%, 거주 8년+자녀 1인당 4년 최대 20년, 청년 19~39세 50% 이상 우선)과 현행 통합공공임대(기준 중위소득 150% 이하, 총자산 3억 4,500만원 이하(2026 기준)), LH 3개월 이상 공실 5만 7,000호 소득·자산 기준 한시 면제를 가구원 수·월 가구소득·총자산으로 판정하는 무료 도구."}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"보편형 공공임대가 뭔가요?","acceptedAnswer":{"@type":"Answer","text":"기존 통합공공임대보다 소득·자산 기준을 완화해 중산층까지 입주할 수 있게 한 새로운 공공임대 유형입니다. 2026-12-22 국무회의 「2027년 경제정책방향」·「3대 민생 프로젝트(주거 안심)」에서 기준이 확정됐습니다. 무주택 가구 대상, 소득 기준 중위소득 200% 이하, 자산 기준 5억 1,000만원 이하(2026년 기준, 소득 5분위 4분위 평균 자산), 임대료 시세의 80~90%(미성년 자녀 양육 가구는 5%포인트 인하), 거주기간 기본 8년에 자녀 1명당 4년씩 최대 20년, 청년(만 19~39세) 50% 이상 우선 공급입니다. 2027년 3만 가구, 2030년까지 19만 3천 가구를 공급합니다."}},{"@type":"Question","name":"4인 가구 월소득 1,299만원도 들어갈 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"정부가 2026-12-22 발표에서 든 금액은 2026년 기준 중위소득으로 계산한 금액입니다(4인 200% = 월 1,299만원). 2027년 1월 1일부터 시행되는 보건복지부고시 제2026-157호의 2027년 기준 중위소득으로 계산하면 4인 가구 200%는 월 13,859,770원(약 1,386만원), 연소득 약 1억 6,600만원입니다. 1인 5,472,084원(547만원), 2인 8,961,290원(896만원), 3인 11,436,182원(1,144만원)입니다."}},{"@type":"Question","name":"자산 기준 5억 1,000만원은 어느 해 기준인가요?","acceptedAnswer":{"@type":"Answer","text":"2026년 기준입니다. 정부는 소득 5분위 4분위(상위 20~40%)의 평균 자산 5억 1,000만원(2026년 기준)으로 정했습니다. 2027년 입주자 모집 공고에서 갱신될 예정이므로 신청 전 모집공고의 자산 기준을 확인해야 합니다. 총자산은 부동산·자동차·금융자산·일반자산을 합산하고 부채를 차감해 사회보장정보시스템으로 세대원 전원을 조회합니다."}},{"@type":"Question","name":"보편형 공공임대 임대료는 시세의 몇 %인가요?","acceptedAnswer":{"@type":"Answer","text":"입주자 소득에 따라 시세의 80~90%입니다. 기준 중위소득 100% 이하 80%, 100% 초과 150% 이하 85%, 150% 초과 90%이고 평균 85%입니다. 미성년 자녀를 양육하는 가구는 5%포인트 더 낮춰 75~85%가 됩니다. 입주 후 자녀를 낳아도 같은 혜택을 받고 자녀가 성년이 될 때까지 적용됩니다. 시세 100만원이면 80~90만원, 자녀 양육 가구는 75~85만원입니다."}},{"@type":"Question","name":"거주기간은 얼마나 되나요?","acceptedAnswer":{"@type":"Answer","text":"기본 8년이고 미성년 자녀 1명당 4년씩 연장해 최대 20년입니다. 자녀가 없으면 8년, 1명이면 12년, 2명이면 16년, 3명 이상이면 20년입니다. 입주 후 소득이나 자산이 기준을 넘어도 기본 거주기간 8년은 보장되지만, 계약 갱신 시 주변 시세를 넘지 않는 범위에서 임대료가 할증될 수 있습니다. 구체적인 할증률은 2027년 상반기 별도 고시로 정해집니다."}},{"@type":"Question","name":"청년 우선 공급은 얼마나 되나요?","acceptedAnswer":{"@type":"Answer","text":"전체 물량의 50% 이상을 만 19~39세 청년층에 우선 공급합니다. 지방자치단체와 공공주택사업자가 지역별 수요를 고려해 청년 우선 공급 비중을 최대 70%까지 높일 수 있고, 청년전용타운은 100% 청년층에 공급합니다. 입주자는 원칙적으로 추첨으로 선정합니다."}},{"@type":"Question","name":"맞벌이 신혼부부 소득 기준은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"정부는 결혼으로 입주 자격을 잃는 것을 막기 위해 2인 가구 이상 맞벌이 신혼부부에게 1인 가구 소득 기준의 2배 수준인 별도 기준을 두기로 했습니다. 2026년 기준 월 1,026만원이며, 2027년 기준 중위소득으로 환산하면 약 1,094만원(1인 200% 5,472,084원 × 2)으로 추정됩니다. 확정 금액은 모집공고에서 확인해야 합니다."}},{"@type":"Question","name":"통합공공임대와 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"통합공공임대는 일반공급 소득 기준이 기준 중위소득 150% 이하(1인 가구 170%, 2인 가구 160%)이고 총자산 3억 4,500만원 이하(2026년 기준), 자동차 4,542만원 이하이며 최대 30년 거주할 수 있고 임대료는 소득에 따라 시세의 35~90%입니다. 보편형 공공임대는 소득 200% 이하, 자산 5억 1,000만원 이하(2026년 기준), 임대료 시세 80~90%(자녀 5%포인트 인하), 거주 8년에 자녀 1명당 4년씩 최대 20년입니다."}},{"@type":"Question","name":"LH 3개월 이상 공실은 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"2026년 9월 기준 3개월 이상 비어 있는 LH 공적임대주택은 전국 약 5만 7,000가구, 수도권 21,381가구(서울 약 1,300, 경기 약 1만 8,000, 인천 약 2,000)입니다. 정부는 이 주택을 모집할 때 소득·자산 기준을 한시적으로 적용하지 않고 무주택자에게 공급하며, 청년형 등 유형별 입주 제한도 완화합니다. 2027년 1월 중순에 첫 입주자 모집을 시작하고, 1년 시행 후 연장 여부를 결정합니다."}},{"@type":"Question","name":"통합공공임대는 1인·2인 가구 기준이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"네. 통합공공임대 일반공급 소득 기준은 3인 이상 가구 기준 중위소득 150% 이하이고, 1인 가구는 170%, 2인 가구는 160%까지 완화됩니다. 신혼부부·한부모가족은 부부가 모두 소득이 있으면 180%(2인 가구 190%)까지 적용됩니다. 자산 기준은 세대 총자산 3억 4,500만원 이하, 자동차는 한 대당 4,542만원 이하(2026년 기준)입니다."}},{"@type":"Question","name":"이 판정 결과는 확정인가요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 공개된 1차 자료와 기준으로 계산한 참고용 판정입니다. 실제 자격은 입주자 모집공고와 사회보장정보시스템 조회값(세대원 전원 합산, 태아 포함)으로 정해지고, 입주자는 추첨으로 선정됩니다. 자산 기준은 2026년 기준이라 2027년 공고에서 갱신될 수 있고, 입주 보장이 아닙니다. 정부·국토교통부·LH의 공식 서비스가 아닙니다."}}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#scan">판정기로 바로 가기</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#top" aria-label="보편문턱 홈">
+      <span class="mark" aria-hidden="true"><!--PF_BRAND_MARK--></span>
+      <span class="brand-txt"><b>보편문턱</b><i>RENTAL THRESHOLD</i></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#scan">3문 판정</a>
+      <a href="#doors">3문 한눈에</a>
+      <a href="#changed">2027 기준표</a>
+      <a href="#lh">LH 공실</a>
+      <a href="#sources">출처</a>
+    </nav>
+    <a class="btn primary sm" href="#scan">내 3문 점검</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ── 히어로 ─────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow">2027 보편형 공공임대 · LH 공실 1월 중순 모집</p>
+        <h1>내 소득·자산으로,<br><em>공공임대 문</em>이 열릴까</h1>
+        <p class="lede"><b>가구원 수 · 월 소득 · 총자산</b> 세 가지만 넣으면 ① 2027 <b>보편형 공공임대</b> ② 현행 <b>통합공공임대</b> ③ <b>LH 3개월 이상 공실</b> 무자격 모집까지 세 문을 바로 판정해요. 접어 둔 세부 옵션을 펼치면 <b>내 임대료율(80·85·90% − 자녀 5%p)</b> · <b>예상 월세</b> · <b>거주기간(8년 + 자녀 1인당 4년, 최대 20년)</b> · <b>청년 우선 50%</b>까지 계산해 드려요.</p>
+        <div class="statusline">
+          <span class="st warn" id="hero-status">2027 보편형 기준 · 2026-12-22 국무회의 확정</span>
+          <span class="st info">LH 공실 첫 모집 2027년 1월 중순</span>
+          <span class="st info">2027 기준 중위소득 고시 제2026-157호</span>
+          <span class="st info">정부 공식 서비스 아님 · 참고용</span>
+        </div>
+        <ul class="chips">
+          <li>보편형 소득 중위 200% 이하</li>
+          <li>보편형 자산 5억 1,000만원 (2026 기준)</li>
+          <li>통합공공임대 150% · 3억 4,500만원</li>
+          <li>LH 공실 5만 7,000호</li>
+          <li>입력값 서버 전송 0</li>
+        </ul>
+        <p class="hero-note">2026-12-22 국무회의 「2027년 경제정책방향」·「3대 민생 프로젝트(주거 안심)」, 보건복지부고시 제2026-157호(2027 기준 중위소득), LH 청약플러스 통합공공임대 입주자격 안내를 2026-12-22에 재확인했어요. 자산 기준 5억 1,000만원·3억 4,500만원은 2026년 기준이라 2027년 공고에서 갱신될 수 있어요.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#scan">내 3문 판정하기</a>
+          <a class="btn ghost" href="#changed">2027 기준표 먼저 보기</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 440 392" role="presentation">
+          <defs>
+            <linearGradient id="rbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B3A34"/><stop offset=".6" stop-color="#0E211E"/><stop offset="1" stop-color="#07110F"/></linearGradient>
+            <radialGradient id="rbloom" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4FD2C0" stop-opacity=".30"/><stop offset="1" stop-color="#4FD2C0" stop-opacity="0"/></radialGradient>
+            <radialGradient id="ramber" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E0A94A" stop-opacity=".30"/><stop offset="1" stop-color="#E0A94A" stop-opacity="0"/></radialGradient>
+            <linearGradient id="rdoor1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A6A60"/><stop offset="1" stop-color="#0D2A26"/></linearGradient>
+            <linearGradient id="rdoor2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A4A47"/><stop offset="1" stop-color="#131E1C"/></linearGradient>
+            <linearGradient id="rdoor3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6B5220"/><stop offset="1" stop-color="#1E1A0E"/></linearGradient>
+          </defs>
+          <rect x="1" y="1" width="438" height="390" rx="26" fill="url(#rbg)"/>
+          <rect x="1.5" y="1.5" width="437" height="389" rx="25.5" fill="none" stroke="#4FD2C0" stroke-opacity=".26"/>
+          <ellipse cx="340" cy="46" rx="200" ry="100" fill="url(#rbloom)"/>
+          <ellipse cx="66" cy="352" rx="170" ry="90" fill="url(#ramber)"/>
+          <rect class="hero-sweep" x="48" y="1" width="344" height="1.8" rx=".9" fill="#B8F5E0" opacity=".8"/>
+
+          <text x="26" y="34" fill="#9FC5BE" font-size="10.5" font-weight="700" letter-spacing=".14em">RENTAL THRESHOLD · 2027</text>
+          <text x="26" y="62" fill="#FFFFFF" font-size="21" font-weight="780" letter-spacing="-.025em">2027 공공임대 세 문</text>
+          <text x="26" y="82" fill="#9FC5BE" font-size="10.6" font-weight="560">예시 · 4인 · 월 1,100만원 · 총자산 4억원</text>
+
+          <!-- ① 보편형 -->
+          <rect x="26" y="96" width="116" height="198" rx="14" fill="rgba(111,224,206,.10)" stroke="rgba(111,224,206,.46)"/>
+          <text x="84" y="118" text-anchor="middle" fill="#A8F4E4" font-size="11.2" font-weight="800">① 보편형</text>
+          <text x="84" y="133" text-anchor="middle" fill="#C7E4DC" font-size="9.4" font-weight="600">2027 신규</text>
+          <path d="M58 250 V197 a26 26 0 0 1 52 0 V250 Z" fill="url(#rdoor1)" stroke="#4FD2C0" stroke-width="1.8"/>
+          <path d="M67 250 V199 a17 17 0 0 1 34 0 V250" fill="none" stroke="#9BF0E0" stroke-opacity=".32" stroke-width="1.2"/>
+          <g class="hero-key">
+            <circle cx="84" cy="211" r="4.6" fill="#E4F8F2"/>
+            <path d="M84 215 v9" stroke="#E4F8F2" stroke-width="2.8" stroke-linecap="round"/>
+          </g>
+          <rect x="52" y="250" width="64" height="5" rx="2.5" fill="#4FD2C0" fill-opacity=".55"/>
+          <text x="84" y="276" text-anchor="middle" fill="#A8F4E4" font-size="16" font-weight="840" letter-spacing="-.03em">가능</text>
+          <text x="84" y="290" text-anchor="middle" fill="#9FC5BE" font-size="8.4" font-weight="600">소득 200% · 자산 5.1억</text>
+
+          <!-- ② 통합공공임대 -->
+          <rect x="158" y="96" width="116" height="198" rx="14" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.14)"/>
+          <text x="216" y="118" text-anchor="middle" fill="#C7D8D2" font-size="11.2" font-weight="800">② 통합</text>
+          <text x="216" y="133" text-anchor="middle" fill="#9FB5AE" font-size="9.4" font-weight="600">현행</text>
+          <path d="M190 250 V197 a26 26 0 0 1 52 0 V250 Z" fill="url(#rdoor2)" stroke="#8CA5A0" stroke-width="1.8"/>
+          <path d="M199 250 V199 a17 17 0 0 1 34 0 V250" fill="none" stroke="#B9C9C5" stroke-opacity=".22" stroke-width="1.2"/>
+          <rect x="208" y="210" width="16" height="13" rx="3" fill="#FFB7A6"/>
+          <path d="M211 210 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#FFB7A6" stroke-width="2"/>
+          <rect x="184" y="250" width="64" height="5" rx="2.5" fill="#8CA5A0" fill-opacity=".45"/>
+          <text x="216" y="276" text-anchor="middle" fill="#FFB7A6" font-size="16" font-weight="840" letter-spacing="-.03em">초과</text>
+          <text x="216" y="290" text-anchor="middle" fill="#9FB5AE" font-size="8.4" font-weight="600">소득 150% · 자산 3.45억</text>
+
+          <!-- ③ LH 공실 -->
+          <rect x="290" y="96" width="116" height="198" rx="14" fill="rgba(201,134,26,.10)" stroke="rgba(242,200,121,.46)"/>
+          <text x="348" y="118" text-anchor="middle" fill="#FFD79A" font-size="11.2" font-weight="800">③ LH 공실</text>
+          <text x="348" y="133" text-anchor="middle" fill="#E8D9B8" font-size="9.4" font-weight="600">1월 중순 모집</text>
+          <path d="M322 250 V197 a26 26 0 0 1 52 0 V250 Z" fill="url(#rdoor3)" stroke="#F2C879" stroke-width="1.8"/>
+          <path d="M322 250 V197 a26 26 0 0 1 17-22.4 l-3 75.4 z" fill="#FFE7B0" fill-opacity=".30" stroke="#F2C879" stroke-opacity=".75" stroke-width="1.2"/>
+          <path d="M341 246 l13-11 M341 246 v-9 h9" fill="none" stroke="#FFE7B0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="316" y="250" width="64" height="5" rx="2.5" fill="#F2C879" fill-opacity=".55"/>
+          <text x="348" y="276" text-anchor="middle" fill="#FFD79A" font-size="16" font-weight="840" letter-spacing="-.03em">가능</text>
+          <text x="348" y="290" text-anchor="middle" fill="#E8D9B8" font-size="8.4" font-weight="600">소득·자산 한시 면제</text>
+
+          <!-- 문턱 선 + 핵심 숫자 -->
+          <rect x="26" y="299" width="388" height="2" rx="1" fill="#F2C879" opacity=".5"/>
+          <rect x="26" y="309" width="388" height="66" rx="14" fill="rgba(255,255,255,.035)" stroke="rgba(111,224,206,.16)"/>
+          <text x="40" y="330" fill="#A8F4E4" font-size="10.2" font-weight="760">보편형 핵심 숫자</text>
+          <text x="40" y="349" fill="#D8EFE8" font-size="11.2" font-weight="700">소득 중위 200% · 자산 5억 1,000만원(2026 기준)</text>
+          <text x="40" y="366" fill="#B9D8CF" font-size="9.6" font-weight="560">임대료 시세 80·85·90% (자녀 −5%p) · 거주 8년+자녀 1인당 4년, 최대 20년</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 딸깍이 + 쉬운 말 사전 ─────────────── -->
+  <!--PF_MATE-->
+
+  <!-- ── 판정 워크스페이스 ─────────────────── -->
+  <section class="sec" id="scan">
+    <div class="print-only print-head">
+      <b>보편문턱 — 2027 보편형 공공임대·통합공공임대·LH 공실 3문 판정 요약</b>
+      <span>인쇄일 <span id="print-date"></span> · 2026-12-22 국무회의 「2027 경제정책방향」·「3대 민생 프로젝트(주거 안심)」 · 보건복지부고시 제2026-157호(2027 기준 중위소득) · 자산 기준 2026년 기준(2027 공고 갱신 예정) · 정부·LH 공식 서비스 아님 · 참고용 · 최종 자격은 모집공고·사회보장정보시스템 조회로 정해져요</span>
+    </div>
+    <div class="sec-head">
+      <p class="kicker">3입력 판정 · 딸깍 3번</p>
+      <h2>세 가지만 넣으면, <em>공공임대 세 문</em>이 보입니다</h2>
+      <p class="sub"><b>가구원 수 · 월 소득 · 총자산</b>만 넣으세요. 기본값이 있어서 그냥 두고 봐도 되고, 결과 3카드가 옆에서 바로 바뀌어요. 자녀·청년·맞벌이 신혼·무주택 여부·시세는 아래 <b>접어 둔 ‘세부 옵션’</b>에서 열 수 있어요.</p>
+    </div>
+
+    <div class="work">
+      <!-- 입력 -->
+      <form class="panel form-panel" id="form" novalidate onsubmit="return false">
+        <div class="step">
+          <div class="step-head"><span class="step-n">1</span><h3>가구원 수</h3><span>기준 중위소득이 달라져요</span></div>
+          <div class="opt-grid seven" role="radiogroup" aria-label="가구원 수">
+            <button type="button" class="opt slim center" data-size="1" role="radio" aria-checked="false"><span class="opt-t">1인</span></button>
+            <button type="button" class="opt slim center" data-size="2" role="radio" aria-checked="false"><span class="opt-t">2인</span></button>
+            <button type="button" class="opt slim center" data-size="3" role="radio" aria-checked="false"><span class="opt-t">3인</span></button>
+            <button type="button" class="opt slim center is-on" data-size="4" role="radio" aria-checked="true"><span class="opt-t">4인</span></button>
+            <button type="button" class="opt slim center" data-size="5" role="radio" aria-checked="false"><span class="opt-t">5인</span></button>
+            <button type="button" class="opt slim center" data-size="6" role="radio" aria-checked="false"><span class="opt-t">6인</span></button>
+            <button type="button" class="opt slim center" data-size="7" role="radio" aria-checked="false"><span class="opt-t">7인</span></button>
+          </div>
+          <p class="hint">기준 중위소득은 <b>가구원 수</b>로 달라져요(2027 고시). 8인 이상은 7인 금액 + 1인마다 <b>1,023,464원</b>이에요.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-head"><span class="step-n">2</span><h3>월 가구소득 (세전)</h3><span>만원 단위</span></div>
+          <label class="suffix">
+            <input id="income" type="number" min="0" step="10" inputmode="numeric" value="1100" aria-label="월 가구소득(만원)">
+            <em>만원</em>
+          </label>
+          <div class="qchips" aria-label="자주 쓰는 월 소득">
+            <button type="button" class="qchip" data-income="200">200만</button>
+            <button type="button" class="qchip" data-income="400">400만</button>
+            <button type="button" class="qchip" data-income="600">600만</button>
+            <button type="button" class="qchip" data-income="800">800만</button>
+            <button type="button" class="qchip" data-income="1000">1,000만</button>
+            <button type="button" class="qchip" data-income="1100">1,100만</button>
+            <button type="button" class="qchip" data-income="1300">1,300만</button>
+            <button type="button" class="qchip" data-income="1500">1,500만</button>
+          </div>
+          <p class="hint">가구원 전체의 <b>월평균 소득(세전)</b>이에요. 근로·사업·연금·이자 등을 합산하고, 실제 판정은 <b>사회보장정보시스템 조회값</b>으로 해요.</p>
+        </div>
+
+        <div class="step">
+          <div class="step-head"><span class="step-n">3</span><h3>총자산</h3><span>부동산+차량+금융+일반 − 부채</span></div>
+          <label class="suffix">
+            <input id="assets" type="number" min="0" step="100" inputmode="numeric" value="40000" aria-label="총자산(만원)">
+            <em>만원</em>
+          </label>
+          <div class="qchips" aria-label="자주 쓰는 총자산">
+            <button type="button" class="qchip" data-assets="10000">1억</button>
+            <button type="button" class="qchip" data-assets="25000">2.5억</button>
+            <button type="button" class="qchip" data-assets="30000">3억</button>
+            <button type="button" class="qchip" data-assets="34500">3.45억</button>
+            <button type="button" class="qchip" data-assets="40000">4억</button>
+            <button type="button" class="qchip" data-assets="51000">5.1억</button>
+            <button type="button" class="qchip" data-assets="60000">6억</button>
+          </div>
+          <p class="hint"><b>총자산 = 부동산 + 자동차 + 금융자산 + 일반자산 − 부채</b>(세대원 전원 합산). 기본값 4억은 <b>보편형은 되고 통합공공임대는 안 되는</b> 예시예요.</p>
+        </div>
+
+        <details class="detail-box" id="detail-box">
+          <summary>세부 옵션 — 자녀·청년·맞벌이 신혼·무주택·시세 <small>임대료율·거주기간에 반영</small></summary>
+          <div class="dsec">
+            <span class="lbl">미성년 자녀 수 (임대료 −5%p · 거주 +4년/명)</span>
+            <div class="opt-grid" style="grid-template-columns:repeat(4,minmax(0,1fr))" role="radiogroup" aria-label="미성년 자녀 수">
+              <button type="button" class="opt slim center is-on" data-minors="0" role="radio" aria-checked="true"><span class="opt-t">0명</span></button>
+              <button type="button" class="opt slim center" data-minors="1" role="radio" aria-checked="false"><span class="opt-t">1명</span></button>
+              <button type="button" class="opt slim center" data-minors="2" role="radio" aria-checked="false"><span class="opt-t">2명</span></button>
+              <button type="button" class="opt slim center" data-minors="3" role="radio" aria-checked="false"><span class="opt-t">3명 이상</span></button>
+            </div>
+          </div>
+          <div class="dsec">
+            <span class="lbl">청년인가요? (만 19~39세)</span>
+            <div class="opt-grid two" role="radiogroup" aria-label="청년 여부">
+              <button type="button" class="opt slim center" data-youth="yes" role="radio" aria-checked="false"><span class="opt-t">예 — 19~39세</span></button>
+              <button type="button" class="opt slim center is-on" data-youth="no" role="radio" aria-checked="true"><span class="opt-t">아니요</span></button>
+            </div>
+          </div>
+          <div class="dsec">
+            <span class="lbl">맞벌이 신혼부부인가요? (별도 소득 기준)</span>
+            <div class="opt-grid two" role="radiogroup" aria-label="맞벌이 신혼부부 여부">
+              <button type="button" class="opt slim center" data-newly="yes" role="radio" aria-checked="false"><span class="opt-t">예 — 둘 다 소득</span></button>
+              <button type="button" class="opt slim center is-on" data-newly="no" role="radio" aria-checked="true"><span class="opt-t">아니요</span></button>
+            </div>
+            <p class="hint">보편형 <b>맞벌이 신혼</b>은 1인 기준의 2배 수준(2026 기준 1,026만원, 2027 환산 시 약 1,094만원 <b>추정</b>), 통합공공임대 맞벌이 신혼·한부모는 180%(2인 190%)예요.</p>
+          </div>
+          <div class="dsec">
+            <span class="lbl">무주택인가요? (세 문 모두의 기본 요건)</span>
+            <div class="opt-grid two" role="radiogroup" aria-label="무주택 여부">
+              <button type="button" class="opt slim center is-on" data-homeless="yes" role="radio" aria-checked="true"><span class="opt-t">무주택</span></button>
+              <button type="button" class="opt slim center" data-homeless="no" role="radio" aria-checked="false"><span class="opt-t">주택 있음</span></button>
+            </div>
+          </div>
+          <div class="dsec">
+            <span class="lbl">4,542만원 초과 비영업용 승용차가 있나요? (통합공공임대 기준)</span>
+            <div class="opt-grid two" role="radiogroup" aria-label="자동차 가액 기준 초과 여부">
+              <button type="button" class="opt slim center is-on" data-car="no" role="radio" aria-checked="true"><span class="opt-t">없음 · 기준 이하</span></button>
+              <button type="button" class="opt slim center" data-car="yes" role="radio" aria-checked="false"><span class="opt-t">있음 · 초과</span></button>
+            </div>
+          </div>
+          <div class="dsec">
+            <span class="lbl">비교할 시세 월 임대료 (가정)</span>
+            <label class="suffix">
+              <input id="market" type="number" min="0" step="5" inputmode="numeric" value="100" aria-label="시세 월 임대료(만원)">
+              <em>만원</em>
+            </label>
+            <div class="qchips" aria-label="자주 쓰는 시세">
+              <button type="button" class="qchip" data-market="60">60만</button>
+              <button type="button" class="qchip" data-market="80">80만</button>
+              <button type="button" class="qchip" data-market="100">100만</button>
+              <button type="button" class="qchip" data-market="120">120만</button>
+              <button type="button" class="qchip" data-market="150">150만</button>
+            </div>
+            <p class="hint">시세는 단지별로 달라요. 여기 값은 <b>예상 월 임대료</b>를 보여 주는 가정일 뿐이에요.</p>
+          </div>
+        </details>
+
+        <div class="actions no-print">
+          <button class="btn ghost sm" type="button" id="reset">기본 예시값으로</button>
+          <button class="btn ghost sm" type="button" id="share-btn">공유 텍스트 복사</button>
+          <button class="btn ghost sm" type="button" id="print-btn">A4로 인쇄</button>
+        </div>
+      </form>
+
+      <!-- 결과 -->
+      <aside class="result" id="result" aria-live="polite" aria-label="판정 결과">
+        <div class="verdict" id="verdict" data-tone="emerald">
+          <p class="vk" id="v-kicker">3문 판정 <i>2027 보편형 · 현행 통합 · LH 공실</i></p>
+          <p class="vmain" id="v-main">—</p>
+          <p class="vsub" id="v-sub"></p>
+          <div class="vchips" id="v-chips"></div>
+          <p class="vnote">정부·국토교통부·LH의 공식 서비스가 아닌 참고용 판정이에요. 최종 자격은 모집공고와 사회보장정보시스템 조회값으로 정해져요.</p>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><span class="k">내 소득 / 중위</span><b class="v" id="k-ratio">—</b><span class="s" id="k-ratio-s"></span></div>
+          <div class="kpi hi"><span class="k">2027 200% 선</span><b class="v" id="k-limit200">—</b><span class="s" id="k-limit200-s"></span></div>
+          <div class="kpi"><span class="k">통합공공임대 150% 선</span><b class="v" id="k-limit150">—</b><span class="s" id="k-limit150-s"></span></div>
+          <div class="kpi" id="k-asset-box"><span class="k">보편형 자산 여유</span><b class="v" id="k-asset">—</b><span class="s" id="k-asset-s"></span></div>
+        </div>
+
+        <div class="doors" aria-label="세 문 판정">
+          <article class="door" id="door-universal">
+            <div class="door-top"><span class="door-n">1</span><span class="door-name">보편형 공공임대</span><span class="door-tag">2027 신규</span></div>
+            <p class="door-status" id="du-status">—</p>
+            <ul class="gate-list" id="du-rows"></ul>
+            <p class="door-foot"><b>임대료</b> 시세 80~90% · 자녀 −5%p<br><b>거주</b> 8년 + 자녀 1명당 4년(최대 20년) · <b>청년</b> 50% 이상 우선</p>
+          </article>
+          <article class="door" id="door-integrated">
+            <div class="door-top"><span class="door-n">2</span><span class="door-name">통합공공임대</span><span class="door-tag">현행</span></div>
+            <p class="door-status" id="di-status">—</p>
+            <ul class="gate-list" id="di-rows"></ul>
+            <p class="door-foot"><b>임대료</b> 소득연계 시세 35~90% · <b>거주</b> 최대 30년(2년 단위 계약) · 자동차 4,542만원 이하(2026 기준)</p>
+          </article>
+          <article class="door" id="door-lh">
+            <div class="door-top"><span class="door-n">3</span><span class="door-name">LH 3개월 이상 공실</span><span class="door-tag">1월 중순 모집</span></div>
+            <p class="door-status" id="dl-status">—</p>
+            <ul class="gate-list" id="dl-rows"></ul>
+            <p class="door-foot"><b>전국 5만 7,000호</b> (수도권 21,381호) · 2027년 1월 중순 첫 입주자 모집 · 1년 시행 후 연장 여부 결정</p>
+          </article>
+        </div>
+
+        <div class="panel">
+          <div class="pt"><span class="pn">임</span>보편형 — 내 임대료율·거주기간 <span class="sub">2027 기준 중위소득 · 접기 세부 옵션 반영</span></div>
+          <div class="calc-grid" id="rent-boxes"></div>
+          <div class="rate-brackets" id="rate-brackets" aria-label="소득 구간별 임대료율"></div>
+          <p class="rate-note">임대료율은 보편형 입주자 소득이 2027 기준 중위소득의 <b>100% 이하이면 시세의 80%</b>, 100% 초과 150% 이하 85%, 150% 초과 90%예요. <b>미성년 자녀 양육 가구는 5%p 인하</b>(75·80·85%)되고 자녀가 성년이 될 때까지 적용돼요. 시세는 단지별로 다르고, 보증금 전환·갱신 할증은 공고를 확인하세요.</p>
+          <p class="rate-stale" id="rate-stale" hidden><b>지금 조건은 보편형 문턱을 넘어요.</b> 위 임대료율·거주기간은 보편형에 입주 가능할 때 적용되는 기준이에요.</p>
+        </div>
+
+        <div class="panel">
+          <div class="pt"><span class="pn">주</span>주의 — 놓치기 쉬운 것</div>
+          <ul class="warn-list" id="warn-list">
+            <li><b>자산 기준은 2026년 기준</b> — 보편형 5억 1,000만원(4분위 평균 자산), 통합공공임대 3억 4,500만원·자동차 4,542만원. 2027년 공고에서 갱신될 수 있어요.</li>
+            <li><b>정부 발표 예시는 2026년 기준 중위소득</b> — 1인 513만·4인 1,299만·맞벌이 신혼 1,026만원은 2026년 기준이에요. 이 도구는 2027년 1월 1일 시행 고시(제2026-157호)의 2027 기준 중위소득으로 계산해요(4인 200% = 1,386만원).</li>
+            <li><b>소득·자산은 조회값</b> — 사회보장정보시스템이 세대원 전원(태아 포함)을 합산해 판정해요. 내가 계산한 값과 다를 수 있어요.</li>
+            <li><b>입주 보장 아님 · 추첨</b> — 보편형은 추첨이고 전체 물량의 50% 이상을 만 19~39세 청년에게 우선 공급해요(지자체 최대 70%, 청년전용타운 100%).</li>
+            <li><b>맞벌이 신혼 별도 기준은 추정</b> — 1인 기준의 2배 수준만 발표됐어요(2026 기준 1,026만원 → 2027 환산 약 1,094만원). 확정 금액은 공고 확인.</li>
+            <li><b>LH 공실은 한시 조치</b> — 1년 시행 후 연장 여부 결정. 선정 방식·지역별 물량은 모집 공고를 확인하세요.</li>
+          </ul>
+        </div>
+
+        <p class="result-note"><b>이 판정은 참고용이에요.</b> 정부·국토교통부·LH·한국토지주택공사의 공식 서비스가 아니고, 입주 자격을 보장하지 않아요. 최종 자격은 입주자 모집공고와 사회보장정보시스템 조회값으로 정해지고 입주자는 추첨으로 선정돼요.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ── 3문 한눈에 ─────────────────────────── -->
+  <section class="sec" id="doors">
+    <div class="sec-head">
+      <p class="kicker">3문 한눈에 · 확인일 2026-12-22</p>
+      <h2>보편형 · 통합공공임대 · LH 공실, <em>무엇이 어떻게 다른가</em></h2>
+      <p class="sub">세 문은 조건도, 임대료도, 거주기간도 달라요. <b>소득·자산은 2027 기준 중위소득</b>(고시 제2026-157호)으로 비교하고, <b>자산 기준은 2026년 기준</b>임을 꼭 기억하세요.</p>
+    </div>
+    <div class="cmp-wrap">
+      <table class="cmp-table door-table">
+        <caption>구분별 입주 기준 비교 — 자산 기준 5억 1,000만원·3억 4,500만원·자동차 4,542만원은 2026년 기준(2027 공고 갱신 예정)</caption>
+        <thead><tr><th>구분</th><th>① 보편형 공공임대 (2027 신규)</th><th>② 통합공공임대 (현행)</th><th>③ LH 3개월 이상 공실</th></tr></thead>
+        <tbody>
+          <tr><th>대상</th><td class="hl">무주택 가구</td><td>무주택세대구성원</td><td>무주택자</td></tr>
+          <tr><th>소득</th><td class="hl new"><b>2027 중위 200% 이하</b> · 맞벌이 신혼 별도 기준(1인 기준 2배 수준)</td><td class="new">2027 중위 <b>150% 이하</b> · 1인 170% · 2인 160% · 맞벌이 신혼·한부모 180%(2인 190%)</td><td><b>한시 면제</b> — 입주자 모집 시 소득 기준 미적용</td></tr>
+          <tr><th>자산</th><td class="hl new"><b>5억 1,000만원 이하</b> <span class="tag">2026 기준</span></td><td class="new"><b>3억 4,500만원 이하</b> <span class="tag">2026 기준</span> · 자동차 4,542만원 이하</td><td><b>한시 면제</b> — 자산 기준 미적용</td></tr>
+          <tr><th>임대료</th><td class="hl">시세의 <b>80·85·90%</b>(소득 구간) · 미성년 자녀 <b>−5%p</b> · 평균 85%</td><td>소득연계 <b>시세의 35~90%</b></td><td>유형별 기존 임대조건</td></tr>
+          <tr><th>거주기간</th><td class="hl"><b>기본 8년 + 자녀 1인당 4년</b> · 최대 <b>20년</b></td><td>최대 <b>30년</b>(2년 단위 계약)</td><td>유형별</td></tr>
+          <tr><th>물량·일정</th><td class="hl"><b>2027년 3만 가구</b> · 2030년까지 19만 3천 가구</td><td>전국 공급(연도별 물량은 공고)</td><td><b>전국 5만 7,000호</b>(수도권 21,381호) · <b>2027년 1월 중순 첫 모집</b></td></tr>
+          <tr><th>우선·선정</th><td class="hl">추첨 · <b>청년(19~39세) 50% 이상 우선</b>(최대 70%)</td><td>일반공급 추첨 · 우선공급 배점</td><td>유형별 입주 제한 완화 · 선정 방식은 공고</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cmp-foot">보편형은 2026-12-22 국무회의 「2027년 경제정책방향」·「3대 민생 프로젝트(주거 안심)」 확정 기준, 통합공공임대는 LH 청약플러스 입주자격 안내(2026년 기준) 기준이에요. 2027년 모집공고에서 세부 기준이 바뀔 수 있어요.</p>
+  </section>
+
+  <!-- ── 2027 기준표 · 중위소득 ─────────────── -->
+  <section class="sec" id="changed">
+    <div class="sec-head">
+      <p class="kicker">2027 기준 중위소득 · 고시 제2026-157호</p>
+      <h2>가구원 수별 <em>2027 150%·200% 선</em>과 달라지는 것</h2>
+      <p class="sub">2027년 1월 1일부터 기준 중위소득이 6.7% 오릅니다(4인 6,929,885원). 보편형 <b>200%</b>·통합공공임대 <b>150%</b>는 이 표로 계산해요. 8인 이상은 7인 금액 + 1인마다 1,023,464원이에요.</p>
+    </div>
+    <div class="cmp-wrap">
+      <table class="cmp-table num-table">
+        <caption>2027년 기준 중위소득 100%·150%·200% (월, 원) — 보건복지부고시 제2026-157호(2026-07-29, 2027-01-01 시행)</caption>
+        <thead><tr><th>가구원 수</th><th>100% (중위소득)</th><th>150% (통합공공임대 일반)</th><th>200% (보편형)</th></tr></thead>
+        <tbody>
+          <tr><td>1인</td><td>2,736,042</td><td class="p150">4,104,063</td><td class="p200">5,472,084</td></tr>
+          <tr><td>2인</td><td>4,480,645</td><td class="p150">6,720,968</td><td class="p200">8,961,290</td></tr>
+          <tr><td>3인</td><td>5,718,091</td><td class="p150">8,577,137</td><td class="p200">11,436,182</td></tr>
+          <tr><td>4인</td><td>6,929,885</td><td class="p150">10,394,828</td><td class="p200">13,859,770</td></tr>
+          <tr><td>5인</td><td>8,063,019</td><td class="p150">12,094,529</td><td class="p200">16,126,038</td></tr>
+          <tr><td>6인</td><td>9,129,201</td><td class="p150">13,693,802</td><td class="p200">18,258,402</td></tr>
+          <tr><td>7인</td><td>10,152,665</td><td class="p150">15,228,998</td><td class="p200">20,305,330</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cmp-foot">통합공공임대 일반공급은 1인 가구 170%·2인 가구 160%를 적용하고, 신혼부부·한부모가족은 맞벌이인 경우 180%(2인 가구 190%)를 적용해요. 정부가 2026-12-22 발표에서 든 1인 513만·4인 1,299만원은 2026년 기준 중위소득(2,564,238원·6,494,738원)으로 계산한 금액이에요.</p>
+
+    <div class="tl-grid" style="margin-top:20px">
+      <div class="tl-card"><span class="tl-date">2026-09</span><b class="tl-h">주거안정플랜</b><span class="tl-p">2030년까지 공적주택 119만 가구, 보편형 임대 19만 3천 가구 공급 계획 발표.</span></div>
+      <div class="tl-card is-key"><span class="tl-date">2026-12-22</span><b class="tl-h">보편형 기준 확정</b><span class="tl-p">국무회의 「2027 경제정책방향」·「3대 민생 프로젝트」 — 소득 200%·자산 5억 1,000만원(2026 기준)·임대료 80~90%·거주 8~20년·청년 50% 우선.</span></div>
+      <div class="tl-card is-key"><span class="tl-date">2027년 1월 중순</span><b class="tl-h">LH 공실 첫 입주자 모집</b><span class="tl-p">3개월 이상 공실 5만 7,000호(수도권 21,381호) — 무주택자 소득·자산 기준 한시 면제.</span></div>
+      <div class="tl-card"><span class="tl-date">2027년 상반기</span><b class="tl-h">보편형 임대료 할증률 고시</b><span class="tl-p">갱신 시 소득·자산 초과분 할증률과 세부 기준을 별도 고시로 제정·공개 예정.</span></div>
+    </div>
+    <p class="tl-note"><b>확정된 사실과 추정을 구분했어요.</b> 보편형 소득·자산·임대료율·거주기간·청년 우선 비중과 LH 공실 한시 조치는 2026-12-22 정부 발표로 확인했고, 2027년 자산 기준 갱신 금액·맞벌이 신혼 2027 환산 기준·보편형 자동차 가액 기준·할증률은 <b>공고·고시 확인이 필요</b>해요.</p>
+  </section>
+
+  <!-- ── LH 3개월 이상 공실 ────────────────── -->
+  <section class="sec" id="lh">
+    <div class="sec-head">
+      <p class="kicker">LH 3개월 이상 공실 · 2027년 1월 중순 첫 모집</p>
+      <h2>소득·자산 안 따지고 들어갈 수 있는 <em>빈 공공임대 5만 7,000호</em></h2>
+      <p class="sub">2026년 9월 기준 3개월 이상 비어 있는 LH 공적임대주택은 전국 약 <b>5만 7,000호</b>, 수도권 <b>21,381호</b>예요. 무주택자라면 소득·자산 기준을 한시적으로 적용하지 않고 유형별 입주 제한도 완화해요. 첫 입주자 모집은 <b>2027년 1월 중순</b>이에요.</p>
+    </div>
+    <div class="lh-grid">
+      <div class="lh-box hi"><span>전국 장기 공실</span><b>5만 7,000호</b><i>2026년 9월 기준 · 3개월 이상 공실</i></div>
+      <div class="lh-box hi"><span>수도권 공실</span><b>21,381호</b><i>서울 약 1,300 · 경기 약 1.8만 · 인천 약 2,000</i></div>
+      <div class="lh-box am"><span>첫 입주자 모집</span><b>2027년 1월 중순</b><i>연장 여부는 1년 시행 후 결정</i></div>
+      <div class="lh-box"><span>과거 유사 조치(2020)</span><b>경쟁률 3.2 : 1</b><i>약 2.2만 호 중 실제 계약 약 1.1만 호(46% 수준)</i></div>
+    </div>
+    <ul class="plist" style="margin-top:16px">
+      <li><b>소득·자산 기준 한시 면제</b> — 3개월 이상 공실인 주택은 입주자 모집 시 소득·자산 기준을 적용하지 않아요. 무주택자를 대상으로 모집하고, 1년간 시행한 뒤 연장 여부를 판단해요.</li>
+      <li><b>유형별 입주 제한 완화</b> — 청년형 등 특정 계층을 대상으로 공급한 주택도 장기간 비어 있으면 일반 수요자가 들어갈 수 있게 문을 열어요.</li>
+      <li><b>모집 시기도 앞당겨요</b> — 건설임대는 입주 2년 6개월 전부터, 신축매입임대는 착공 직후(입주 약 1년 6개월 전)부터 모집해 2027년 수도권 공적임대 최대 4만 4,000호를 조기 모집해요.</li>
+      <li><b>신청처</b> — LH 청약플러스(apply.lh.or.kr)와 마이홈포털의 모집공고를 확인하세요. 선정 방식과 지역별 물량은 모집 시점 공고에서 정해져요.</li>
+    </ul>
+    <p class="lh-note">오늘 <b id="today">2026-12-22</b> 기준 · 출처: 2026-12-22 국무회의 「3대 민생 프로젝트(주거 안심)」, 국토교통부 백브리핑 일문일답(2026-12-21). 숫자는 2026년 9월 기준이고 공고 시점에 달라질 수 있어요.</p>
+  </section>
+
+  <!-- ── 준비물 체크리스트 ─────────────────── -->
+  <section class="sec" id="prepare">
+    <div class="sec-head">
+      <p class="kicker">준비물 · A4 인쇄</p>
+      <h2>신청 전에 챙길 것 <em>8가지</em></h2>
+      <p class="sub">체크한 내용은 <b>이 브라우저에만</b> 저장돼요. ‘공유 텍스트 복사’나 ‘A4로 인쇄’를 누르면 지금 내 판정 결과와 함께 한 번에 정리돼요.</p>
+    </div>
+    <div class="prep-grid">
+      <div class="pcard">
+        <h3>내 공공임대 준비 체크리스트</h3>
+        <p class="psub">보편형·통합공공임대·LH 공실 모두에 쓰이는 준비물이에요. 해당하는 것만 체크하세요.</p>
+        <div class="checklist" id="checklist">
+          <label class="cl-item"><input type="checkbox" id="cl1"><span><b>무주택세대구성원 확인</b> — 세대원 전원 무주택(청년은 본인만). 세 문 모두의 기본 요건</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl2"><span><b>2027 기준 중위소득 200%·150% 확인</b> — 가구원 수별 기준(고시 제2026-157호), 가구원 전체 월평균 소득(세전)</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl3"><span><b>총자산 계산</b> — 부동산+자동차+금융자산+일반자산−부채. 보편형 5억 1,000만원·통합 3억 4,500만원(2026 기준 → 2027 공고 확인)</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl4"><span><b>자동차 가액 확인</b> — 통합공공임대는 비영업용 승용차 4,542만원 이하(2026 기준)</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl5"><span><b>사회보장정보시스템 조회 동의서</b> — 세대원 전원의 금융정보 제공 동의. 실제 소득·자산은 조회값으로 판정</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl6"><span><b>미성년 자녀 수 확인</b> — 자녀가 있으면 임대료 −5%p, 거주기간 자녀 1명당 +4년(최대 20년)</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl7"><span><b>청년(19~39세)·신혼부부 요건 확인</b> — 청년 50% 이상 우선, 맞벌이 신혼 별도 소득 기준(2026 기준 1,026만원)</span></label>
+          <label class="cl-item"><input type="checkbox" id="cl8"><span><b>LH 청약플러스 가입·공고 알림</b> — 2027년 1월 중순 LH 3개월 이상 공실 첫 입주자 모집 확인</span></label>
+        </div>
+        <div class="cl-top">
+          <div class="cl-bar" aria-hidden="true"><i id="cl-bar-i"></i></div>
+          <span class="cl-count" id="cl-count">0 / 8 완료</span>
+          <button type="button" class="cl-reset" id="cl-reset">체크 비우기</button>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <h3>내 조건 확인 순서</h3>
+        <p class="psub">복잡할 땐 이 순서대로만 보세요.</p>
+        <ul class="plist">
+          <li><b>① 무주택부터</b> — 보편형·통합공공임대는 무주택세대구성원, LH 공실은 무주택자 대상이에요.</li>
+          <li><b>② 가구원 수</b> — 기준 중위소득은 가구원 수로 정해져요. 2027년 4인 중위소득은 6,929,885원.</li>
+          <li><b>③ 소득</b> — 2027 기준 중위 200%(보편형), 150%(통합·1인 170%·2인 160%)와 비교해요. 세전 월평균이에요.</li>
+          <li><b>④ 자산</b> — 총자산 5억 1,000만원(보편형)·3억 4,500만원(통합) 이하, 2026 기준이라 2027 공고 갱신을 확인해요.</li>
+          <li><b>⑤ 임대료·거주기간</b> — 보편형은 소득 구간 80·85·90%(자녀 −5%p), 거주 8년 + 자녀 1명당 4년(최대 20년).</li>
+          <li><b>⑥ 되면 좋고 안 되면 LH 공실</b> — 소득·자산과 무관한 LH 3개월 이상 공실 5만 7,000호가 2027년 1월 중순 첫 모집이에요.</li>
+        </ul>
+        <div class="actions">
+          <button class="btn ghost sm" type="button" id="print-btn2">A4로 인쇄·PDF 저장</button>
+        </div>
+        <p class="pnote">인쇄물에는 지금 화면의 3문 판정·임대료율·거주기간·3문 비교표·2027 중위소득표·체크리스트가 담겨요. ‘정부·LH 공식 서비스 아님, 참고용’을 머리말에 고정해요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ───────────────────────────────── -->
+  <section class="sec" id="faq">
+    <div class="sec-head">
+      <p class="kicker">자주 묻는 질문</p>
+      <h2>헷갈리는 부분만 <em>짧게</em></h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>보편형 공공임대가 뭔가요?</summary>
+        <div class="fa">기존 통합공공임대보다 소득·자산 기준을 완화해 <b>중산층까지 입주할 수 있게 한 새로운 공공임대 유형</b>이에요. 2026-12-22 국무회의 「2027년 경제정책방향」·「3대 민생 프로젝트(주거 안심)」에서 기준이 확정됐어요. 무주택 가구 대상, <b>소득 기준 중위소득 200% 이하</b>, <b>자산 기준 5억 1,000만원 이하(2026년 기준, 소득 5분위 4분위 평균 자산)</b>, <b>임대료 시세의 80~90%</b>(미성년 자녀 양육 가구는 5%포인트 인하), <b>거주기간 기본 8년에 자녀 1명당 4년씩 최대 20년</b>, <b>청년(만 19~39세) 50% 이상 우선 공급</b>이에요. 2027년 3만 가구, 2030년까지 19만 3천 가구를 공급해요.</div>
+      </details>
+      <details>
+        <summary>4인 가구 월소득 1,299만원도 들어갈 수 있나요?</summary>
+        <div class="fa">정부가 2026-12-22 발표에서 든 금액은 <b>2026년 기준 중위소득</b>으로 계산한 금액이에요(4인 200% = 월 1,299만원). 2027년 1월 1일부터 시행되는 <b>보건복지부고시 제2026-157호</b>의 2027년 기준 중위소득으로 계산하면 4인 가구 200%는 월 <b>13,859,770원(약 1,386만원)</b>, 연소득 약 1억 6,600만원이에요. 1인 5,472,084원(547만원), 2인 8,961,290원(896만원), 3인 11,436,182원(1,144만원)이에요.</div>
+      </details>
+      <details>
+        <summary>자산 기준 5억 1,000만원은 어느 해 기준인가요?</summary>
+        <div class="fa"><b>2026년 기준</b>이에요. 정부는 소득 5분위 4분위(상위 20~40%)의 평균 자산 <b>5억 1,000만원(2026년 기준)</b>으로 정했어요. <b>2027년 입주자 모집 공고에서 갱신될 예정</b>이므로 신청 전 모집공고의 자산 기준을 확인해야 해요. 총자산은 부동산·자동차·금융자산·일반자산을 합산하고 부채를 차감해 <b>사회보장정보시스템</b>으로 세대원 전원을 조회해요.</div>
+      </details>
+      <details>
+        <summary>보편형 공공임대 임대료는 시세의 몇 %인가요?</summary>
+        <div class="fa">입주자 소득에 따라 <b>시세의 80~90%</b>예요. 기준 중위소득 100% 이하 80%, 100% 초과 150% 이하 85%, 150% 초과 90%이고 평균 85%예요. <b>미성년 자녀를 양육하는 가구는 5%포인트 더 낮춰 75~85%</b>가 돼요. 입주 후 자녀를 낳아도 같은 혜택을 받고 자녀가 성년이 될 때까지 적용돼요. 시세 100만원이면 80~90만원, 자녀 양육 가구는 75~85만원이에요.</div>
+      </details>
+      <details>
+        <summary>거주기간은 얼마나 되나요?</summary>
+        <div class="fa"><b>기본 8년</b>이고 <b>미성년 자녀 1명당 4년씩 연장해 최대 20년</b>이에요. 자녀가 없으면 8년, 1명이면 12년, 2명이면 16년, 3명 이상이면 20년이에요. 입주 후 소득이나 자산이 기준을 넘어도 기본 거주기간 8년은 보장되지만, 계약 갱신 시 주변 시세를 넘지 않는 범위에서 임대료가 할증될 수 있어요. 구체적인 할증률은 <b>2027년 상반기 별도 고시</b>로 정해져요.</div>
+      </details>
+      <details>
+        <summary>청년 우선 공급은 얼마나 되나요?</summary>
+        <div class="fa">전체 물량의 <b>50% 이상</b>을 만 19~39세 청년층에 우선 공급해요. 지방자치단체와 공공주택사업자가 지역별 수요를 고려해 청년 우선 공급 비중을 <b>최대 70%</b>까지 높일 수 있고, 청년전용타운은 <b>100%</b> 청년층에 공급해요. 입주자는 원칙적으로 추첨으로 선정해요.</div>
+      </details>
+      <details>
+        <summary>맞벌이 신혼부부 소득 기준은 얼마인가요?</summary>
+        <div class="fa">정부는 결혼으로 입주 자격을 잃는 것을 막기 위해 <b>2인 가구 이상 맞벌이 신혼부부</b>에게 <b>1인 가구 소득 기준의 2배 수준</b>인 별도 기준을 두기로 했어요. 2026년 기준 월 <b>1,026만원</b>이며, 2027년 기준 중위소득으로 환산하면 약 <b>1,094만원</b>(1인 200% 5,472,084원 × 2)으로 추정돼요. 확정 금액은 모집공고에서 확인해야 해요.</div>
+      </details>
+      <details>
+        <summary>통합공공임대와 무엇이 다른가요?</summary>
+        <div class="fa">통합공공임대는 일반공급 소득 기준이 <b>기준 중위소득 150% 이하</b>(1인 가구 170%, 2인 가구 160%)이고 <b>총자산 3억 4,500만원 이하(2026년 기준)</b>, 자동차 4,542만원 이하이며 최대 30년 거주할 수 있고 임대료는 소득에 따라 시세의 35~90%예요. 보편형 공공임대는 소득 <b>200% 이하</b>, 자산 <b>5억 1,000만원 이하(2026년 기준)</b>, 임대료 시세 80~90%(자녀 5%포인트 인하), 거주 8년에 자녀 1명당 4년씩 최대 20년이에요.</div>
+      </details>
+      <details>
+        <summary>LH 3개월 이상 공실은 무엇인가요?</summary>
+        <div class="fa">2026년 9월 기준 3개월 이상 비어 있는 LH 공적임대주택은 전국 약 <b>5만 7,000가구</b>, 수도권 <b>21,381가구</b>(서울 약 1,300, 경기 약 1만 8,000, 인천 약 2,000)예요. 정부는 이 주택을 모집할 때 소득·자산 기준을 한시적으로 적용하지 않고 <b>무주택자</b>에게 공급하며, 청년형 등 유형별 입주 제한도 완화해요. <b>2027년 1월 중순</b>에 첫 입주자 모집을 시작하고, 1년 시행 후 연장 여부를 결정해요.</div>
+      </details>
+      <details>
+        <summary>통합공공임대는 1인·2인 가구 기준이 다른가요?</summary>
+        <div class="fa">네. 통합공공임대 일반공급 소득 기준은 3인 이상 가구 기준 중위소득 150% 이하이고, <b>1인 가구는 170%, 2인 가구는 160%</b>까지 완화돼요. 신혼부부·한부모가족은 부부가 모두 소득이 있으면 <b>180%(2인 가구 190%)</b>까지 적용돼요. 자산 기준은 세대 총자산 3억 4,500만원 이하, 자동차는 한 대당 4,542만원 이하(2026년 기준)예요.</div>
+      </details>
+      <details>
+        <summary>이 판정 결과는 확정인가요?</summary>
+        <div class="fa">아니요. 공개된 1차 자료와 기준으로 계산한 <b>참고용 판정</b>이에요. 실제 자격은 입주자 모집공고와 사회보장정보시스템 조회값(세대원 전원 합산, 태아 포함)으로 정해지고, 입주자는 추첨으로 선정돼요. 자산 기준은 2026년 기준이라 2027년 공고에서 갱신될 수 있고, 입주 보장이 아니에요. 정부·국토교통부·LH의 공식 서비스가 아니에요.</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ── 출처 ──────────────────────────────── -->
+  <section class="sec" id="sources">
+    <div class="sec-head">
+      <p class="kicker">출처 · 확인일 2026-12-22</p>
+      <h2>숫자와 날짜는 <em>여기서</em> 가져왔어요</h2>
+      <p class="sub">검색 요약이 아니라 보건복지부 고시, 정부 보도·브리핑, 국토교통부 일문일답, LH 청약플러스 입주자격 안내와 언론 보도를 대조했어요. 공식 기준이 바뀌면 이 표와 판정기를 함께 고쳐요.</p>
+    </div>
+    <div class="sources-wrap">
+      <table class="sources">
+        <thead><tr><th>항목</th><th>근거</th><th>확인일</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>2027 기준 중위소득 1~7인 표(1인 2,736,042 ~ 7인 10,152,665), 8인 이상 계산식(1인마다 +1,023,464원)</td>
+            <td><a href="https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000283464&amp;chrClsCd=010202&amp;urlMode=admRulRvsInfoR" target="_blank" rel="noopener">보건복지부고시 제2026-157호 「기준 중위소득, 생계급여·의료급여의 수급자 선정기준 및 최저보장수준」 (2026-07-29 전부개정, 2027-01-01 시행)</a> · <a href="https://www.mohw.go.kr/menu.es?mid=a10708010900" target="_blank" rel="noopener">보건복지부 기준 중위소득 안내</a></td>
+            <td>2026-12-22</td>
+          </tr>
+          <tr>
+            <td>보편형 공공임대 소득 200% 이하 · 자산 5억 1,000만원(2026 기준, 4분위 평균) · 임대료 80·85·90% · 미성년 자녀 −5%p · 거주 8년 + 자녀 1명당 4년(최대 20년) · 청년 19~39세 50% 이상 우선 · 2027년 3만 가구 · 2030년 19.3만 가구</td>
+            <td><a href="https://www.yna.co.kr/view/AKR20261221167600003" target="_blank" rel="noopener">연합뉴스 2026-12-22 「2027 경제정책」</a> · <a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=03358726645681144" target="_blank" rel="noopener">이데일리 2026-12-22</a> · <a href="https://www.newsis.com/view/NISX20261220_0003916547" target="_blank" rel="noopener">뉴시스 2026-12-22</a> · <a href="https://www.mt.co.kr/estate/2026/12/22/2026122110172272226" target="_blank" rel="noopener">머니투데이 2026-12-22</a></td>
+            <td>2026-12-22</td>
+          </tr>
+          <tr>
+            <td>2026-12-22 국무회의 「2027년 경제정책방향」·「3대 민생 프로젝트(주거 안심: 국민 주거권 보장)」 확정</td>
+            <td><a href="https://www.newsis.com/view/NISX20261221_0003917355" target="_blank" rel="noopener">뉴시스 2026-12-22 「국토교통부, 3대 민생 프로젝트-주거 안심」</a> · <a href="https://www.fnnews.com/news/202612221040080558" target="_blank" rel="noopener">파이낸셜뉴스 2026-12-22</a></td>
+            <td>2026-12-22</td>
+          </tr>
+          <tr>
+            <td>보편형 입주 후 소득·자산 초과해도 8년 거주 보장 · 갱신 시 시세 이내 할증(할증률 2027 상반기 고시) · 면적 제한 없음 · 맞벌이 신혼 2인 월 1,026만원(2026 기준)</td>
+            <td><a href="https://www.newsis.com/view/NISX20261222_0003918968" target="_blank" rel="noopener">뉴시스 국토부 일문일답 2026-12-22</a> · <a href="https://www.etoday.co.kr/news/view/2663659" target="_blank" rel="noopener">이투데이 일문일답 2026-12-22</a></td>
+            <td>2026-12-22</td>
+          </tr>
+          <tr>
+            <td>LH 3개월 이상 공실 전국 5만 7,000호 · 수도권 21,381호(서울 약 1,300·경기 약 1.8만·인천 약 2,000) · 무주택자 소득·자산 기준 한시 면제(1년 시행 후 연장 판단) · 유형별 입주 제한 완화 · 2027년 1월 중순 첫 모집 · 2020년 경쟁률 3.2:1·계약 약 46%</td>
+            <td><a href="https://www.newsis.com/view/NISX20261222_0003918968" target="_blank" rel="noopener">뉴시스 국토부 일문일답 2026-12-22</a> · <a href="https://www.mt.co.kr/estate/2026/12/22/2026122111151034504" target="_blank" rel="noopener">머니투데이 2026-12-22</a> · <a href="https://newspim.com/news/view/20261221001165" target="_blank" rel="noopener">뉴스핌 2026-12-22</a> · <a href="https://www.joongang.co.kr/article/25489768" target="_blank" rel="noopener">중앙일보 2026-12-22</a></td>
+            <td>2026-12-22</td>
+          </tr>
+          <tr>
+            <td>2027년 기준 150%·200% 금액(4인 1,039만·1,386만, 연소득 1억 6,600만) · 1인 547만·2인 896만원 · 평균 임대료율 85%</td>
+            <td><a href="https://www.mt.co.kr/estate/2026/12/22/2026122110172272226" target="_blank" rel="noopener">머니투데이 2026-12-22</a> · <a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=03358726645681144" target="_blank" rel="noopener">이데일리 2026-12-22</a></td>
+            <td>2026-12-22</td>
+          </tr>
+          <tr>
+            <td>통합공공임대 입주자격: 일반공급 소득 중위 150% 이하(1인 170%·2인 160%) · 신혼부부·한부모 맞벌이 180%(2인 190%) · 총자산 3억 4,500만원 이하(2026 기준) · 자동차 4,542만원 이하 · 최대 30년 · 임대료 시세 35~90%</td>
+            <td><a href="https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201333&amp;mi=1201585" target="_blank" rel="noopener">LH 청약플러스 통합공공임대 입주자격 안내</a> · <a href="https://housing.gg.go.kr/html/24110.do" target="_blank" rel="noopener">경기주거복지포털 통합공공임대주택 안내</a></td>
+            <td>2026-12-22</td>
+          </tr>
+          <tr>
+            <td>건설임대 입주 2년 6개월 전·신축매입임대 착공 직후 모집, 2027년 수도권 공적임대 최대 4만 4,000호 조기 모집</td>
+            <td><a href="https://www.mt.co.kr/estate/2026/12/22/2026122111151034504" target="_blank" rel="noopener">머니투데이 2026-12-22</a> · <a href="https://www.fnnews.com/news/202612221036408191" target="_blank" rel="noopener">파이낸셜뉴스 2026-12-22</a></td>
+            <td>2026-12-22</td>
+          </tr>
+          <tr>
+            <td>보편형 2027년 3만 가구 · 2030년 19만 3천 가구 · 2026년 9월 「주거안정플랜」 후속</td>
+            <td><a href="https://www.yna.co.kr/view/AKR20261221167600003" target="_blank" rel="noopener">연합뉴스 2026-12-22</a> · <a href="https://www.newsis.com/view/NISX20261220_0003916547" target="_blank" rel="noopener">뉴시스 2026-12-22</a></td>
+            <td>2026-12-22</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── 면책 ──────────────────────────────── -->
+  <section class="sec" id="notice">
+    <div class="disclaimer">
+      <b>알려 둡니다 — 정부·국토교통부·LH의 공식 서비스가 아닌 참고용 판정 도구이며, 입주 자격을 보장하지 않아요.</b>
+      <ul>
+        <li>이 도구는 국토교통부·한국토지주택공사(LH)·보건복지부의 공식 서비스가 아니에요. <b>참고용 판정</b>이고, 실제 자격은 입주자 모집공고와 사회보장정보시스템 조회값(세대원 전원 합산, 태아 포함)으로 정해지며, 입주자는 추첨으로 선정돼요.</li>
+        <li>기준은 <b>2026-12-22 국무회의 「2027년 경제정책방향」·「3대 민생 프로젝트(주거 안심: 국민 주거권 보장)」</b>, <b>보건복지부고시 제2026-157호(2027 기준 중위소득, 2027-01-01 시행)</b>, <b>LH 청약플러스 통합공공임대 입주자격 안내(2026년 기준)</b>, 국토교통부 백브리핑 일문일답(2026-12-21)과 언론 보도(확인일 2026-12-22)예요.</li>
+        <li><b>2026년 기준이라 2027년에 바뀔 수 있는 항목</b> — 보편형 자산 기준 5억 1,000만원(4분위 평균 자산), 통합공공임대 총자산 3억 4,500만원·자동차 4,542만원. 2027년 모집공고에서 갱신될 예정이에요.</li>
+        <li><b>확인하지 못해 ‘추정·안내’로 처리한 항목</b> — ① 보편형 2027년 자산 기준 갱신 금액, ② 맞벌이 신혼부부 2027년 환산 기준(2026년 기준 1,026만원, ‘1인 기준 2배 수준’만 발표 → 약 1,094만원 추정), ③ 보편형 자동차 가액 기준, ④ 보편형 갱신 할증률(2027년 상반기 고시 예정), ⑤ LH 공실 한시 조치의 1년 후 연장 여부·지역별 물량·선정 방식, ⑥ 단지별 시세와 보증금 전환율.</li>
+        <li>정부 발표 예시 금액(1인 513만·2인 840만·3인 1,072만·4인 1,299만·맞벌이 신혼 1,026만원)은 <b>2026년 기준 중위소득</b>으로 계산한 금액이에요. 이 도구는 2027년 기준 중위소득(고시 제2026-157호)으로 200%·150% 선을 계산해요.</li>
+        <li>총자산은 부동산·자동차·금융자산·일반자산을 합산하고 부채를 차감해 산출해요. 자동차 가액 기준은 통합공공임대의 비영업용 승용차 1대당 기준이며, 보편형의 자동차 기준은 아직 발표되지 않았어요.</li>
+        <li>입력값은 브라우저 안에서만 계산해요. 서버 전송·회원가입·쿠키·분석 도구가 없어요. <b>체크리스트만</b> 이 브라우저의 로컬 저장소(localStorage)에 저장돼요.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-brand"><b>보편문턱 · RENTAL THRESHOLD</b><span>딸깍공방(Pickteller Labs) 무료 도구</span></div>
+    <div class="foot-links">
+      <a href="https://pickteller.com/" target="_blank" rel="noopener">딸깍공방 전체 도구</a>
+      <a href="https://jeonse.pickteller.com/" target="_blank" rel="noopener">전세문턱 — 전세대출 판정</a>
+      <a href="https://benefit.pickteller.com/" target="_blank" rel="noopener">혜택돋보기 — 주거급여·청년월세</a>
+      <a href="https://apply.lh.or.kr/" target="_blank" rel="noopener">LH 청약플러스</a>
+      <a href="https://www.myhome.go.kr/" target="_blank" rel="noopener">마이홈포털</a>
+      <a href="https://www.molit.go.kr/" target="_blank" rel="noopener">국토교통부</a>
+      <a href="https://www.mohw.go.kr/" target="_blank" rel="noopener">보건복지부</a>
+      <a href="https://www.korea.kr/" target="_blank" rel="noopener">대한민국 정책브리핑</a>
+    </div>
+    <!--PF_FAMILY-->
+    <p class="foot-fine">© 2026 보편문턱(Pickteller Labs). 국토교통부·한국토지주택공사(LH)·보건복지부의 공식 서비스가 아닌 <b>참고용 판정 도구</b>입니다. 2026-12-22 국무회의 「2027년 경제정책방향」·「3대 민생 프로젝트(주거 안심)」, 보건복지부고시 제2026-157호(2027 기준 중위소득), LH 청약플러스 통합공공임대 입주자격 안내(2026년 기준) 기준 · 자산 기준 2026년 기준(2027 공고 갱신 예정) · 입주 보장 아님·추첨 · 출처 확인일 2026-12-22 · 입력값은 서버로 전송되지 않습니다.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+__PF_MOTION__
+<script>
+__APP_JS__
+</script>
+</body>
+</html>
