@@ -18,7 +18,7 @@ from brand_marks import mark  # noqa: E402
 SITE_URL = "https://rental.pickteller.com/"
 HERE = "rental"
 
-# 딸깍공방 패밀리 바 20칩(기존 18개 도구 + 보편문턱 + 허브). 기존 18개 사이트의 19칩 바는 이번 실행에서 건드리지 않는다.
+# 딸깍공방 패밀리 바 20칩(18개 도구 + 보편문턱 + 허브) — 2026-12-22 19개 사이트 전부 20칩으로 통일.
 TOOLS = [
     ("tax", "환급시계", "tax", "TAXCLOCK"),
     ("forms", "서식자판기", "forms", "FORMS"),

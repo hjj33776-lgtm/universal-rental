@@ -735,7 +735,8 @@ select:focus,input[type=number]:focus,input[type=date]:focus{outline:0;border-co
 .num-table td.p150{color:var(--ink-2);font-weight:680}
 
 /* ── 패밀리 바 20칩(보편문턱 편입) ── */
-@media (min-width:600px){.pf-family{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:767px){.pf-family{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:768px){.pf-family{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (min-width:1000px){.pf-family{grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
   .pf-tool{padding:8px 9px;gap:7px}
   .pf-txt b{font-size:11.8px}.pf-txt i{font-size:8.4px;letter-spacing:.02em}}
