@@ -14,8 +14,8 @@ sys.path.insert(0, str(ROOT.parent))
 import pf_mate as M  # noqa: E402
 from brand_marks import mark  # noqa: E402
 
-# 1차 배포는 GitHub Pages. 커스텀 도메인(rental.pickteller.com) 연결은 별도 실행에서 CNAME·SITE_URL 교체로.
-SITE_URL = "https://hjj33776-lgtm.github.io/universal-rental/"
+# 커스텀 도메인(rental.pickteller.com) — 카페24 CNAME + GitHub Pages custom domain + Enforce HTTPS.
+SITE_URL = "https://rental.pickteller.com/"
 HERE = "rental"
 
 # 딸깍공방 패밀리 바 20칩(기존 18개 도구 + 보편문턱 + 허브). 기존 18개 사이트의 19칩 바는 이번 실행에서 건드리지 않는다.
@@ -128,6 +128,7 @@ def main() -> int:
         '    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>\n</urlset>\n',
         encoding="utf-8")
     (ROOT / ".nojekyll").write_text("", encoding="utf-8")
+    (ROOT / "CNAME").write_text("rental.pickteller.com\n", encoding="utf-8")
     print(f"index.html {len(out)/1024:.1f}KB · 패밀리 칩 {len(TOOLS)}개 · 용어 {len(MATE_WORDS)}개 · SITE_URL {SITE_URL}")
     return 0
 

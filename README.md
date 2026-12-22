@@ -2,7 +2,7 @@
 
 2027 **보편형 공공임대** + 현행 **통합공공임대** + **LH 3개월 이상 공실** 무자격 모집을 가구원 수·월 가구소득·총자산 **세 입력**으로 바로 판정하는 정적 1페이지 도구.
 
-- 라이브(1차): https://hjj33776-lgtm.github.io/universal-rental/ (커스텀 도메인 `rental.pickteller.com` 연결은 별도 실행)
+- 라이브: https://rental.pickteller.com/ (2026-12-22 커스텀 도메인 연결 · 구 주소 https://hjj33776-lgtm.github.io/universal-rental/ 는 301)
 - 저장소: https://github.com/hjj33776-lgtm/universal-rental
 - 기준 확인일: **2026-12-22** · 0원 · 로그인 없음 · 서버 전송 0 · 체크리스트만 localStorage
 
@@ -75,10 +75,13 @@
 - `assets/app.css` · `assets/app.js` · `assets/favicon.svg`(고유 마크: 문 3개 + 열쇠구멍, 웜그레이·틸·앰버) · `assets/og.png`
 - `verify.py` — 로컬/`--live` 자체 검수 (정적 90+ · 엔진 3문 3,920 조합 + 임대료·거주기간 1,680 조합 + 경계 25 + 중위소득 19 · 브라우저 조작 · 폭 320~1440 · 다크모드 · 강제 반전 · 인쇄 PDF)
 - `shots.py` — 로컬 스크린샷 · `tools/live_shots.py` — 라이브 스크린샷 · `tools/og_rental.html` · `tools/og_shot.py`
-- 패밀리 바 20칩(기존 18개 도구 + 보편문턱 + 허브). 기존 18개 사이트의 19칩 바와 허브 카드 편입은 별도 실행.
+- 패밀리 바 20칩(18개 도구 + 보편문턱 + 허브). 2026-12-22 19개 사이트 전부 20칩으로 통일.
 
-## 다음 단계 (대표님 승인 후)
+## 커스텀 도메인 (2026-12-22 연결)
 
-1. 카페24 DNS에 `rental` CNAME → `hjj33776-lgtm.github.io` 추가(SMS 2단계) → GitHub Pages custom domain `rental.pickteller.com` · Enforce HTTPS → `build.py`의 `SITE_URL` 교체 + `CNAME` 커밋 → canonical·og:url 갱신
-2. 허브 「딸깍공방」 19종 편입(v15 → v16) · 기존 18개 사이트 패밀리 바 20칩 갱신(family19.py → family20.py)
-3. 15:00 홍보(모든 채널) · 블로그·카드뉴스 소재
+- 카페24 `pickteller.com` 별칭(CNAME) `rental` → `hjj33776-lgtm.github.io` · GitHub Pages custom domain `rental.pickteller.com` · Enforce HTTPS
+- `build.py` `SITE_URL` = `https://rental.pickteller.com/` (canonical·og:url·og:image·JSON-LD·공유 URL·robots·sitemap 자동), `CNAME`·`google0a0da08af174e792.html`(Search Console 소유권)
+
+## 다음 단계
+
+1. 15:00 홍보(모든 채널) · 블로그·카드뉴스 소재

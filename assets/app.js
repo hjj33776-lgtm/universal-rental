@@ -351,7 +351,7 @@
       '③ LH 3개월 이상 공실: ' + lTxt + '\n' +
       '임대료율 ' + r.rate + '% (시세 ' + num(r.market) + '만원 → 월 ' + fmtMonthly(r.monthly) + ') · 거주기간 ' + r.tenure + '년 · 청년 우선 ' + (j.youth ? '해당(50% 이상)' : '해당 없음') + '\n' +
       '2027 기준 중위소득(보건복지부고시 제2026-157호) 기준 · 자산 기준 2026년 기준(2027 공고 갱신 예정) · 참고용, 최종 자격은 모집공고·사회보장정보시스템 확인 · 확인일 2026-12-22\n' +
-      'https://hjj33776-lgtm.github.io/universal-rental/';
+      'https://rental.pickteller.com/';
   }
 
   var toastTimer = null;

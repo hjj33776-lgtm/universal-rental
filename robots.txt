@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hjj33776-lgtm.github.io/universal-rental/sitemap.xml
+Sitemap: https://rental.pickteller.com/sitemap.xml

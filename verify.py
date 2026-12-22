@@ -3,7 +3,7 @@
 
 사용:
   python3 work/venture/universal_rental/verify.py                  # 로컬 (index.html + 로컬 서버)
-  python3 work/venture/universal_rental/verify.py --live           # https://hjj33776-lgtm.github.io/universal-rental/
+  python3 work/venture/universal_rental/verify.py --live           # https://rental.pickteller.com/
   python3 work/venture/universal_rental/verify.py --live <URL>
 """
 from __future__ import annotations
@@ -28,7 +28,7 @@ from playwright.sync_api import sync_playwright  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent
 PORT = 8974
-LIVE = "https://hjj33776-lgtm.github.io/universal-rental/"
+LIVE = "https://rental.pickteller.com/"
 SITE_URL = LIVE
 SHOTS = ROOT / "screenshots"
 
@@ -131,7 +131,7 @@ REQUIRED_PHRASES = [
     "정부·국토교통부·LH의 공식 서비스가 아닌", "참고용", "확인일 2026-12-22",
     "apply.lh.or.kr", "myhome.go.kr", "jeonse.pickteller.com", "benefit.pickteller.com", "pickteller.com",
     "A4", "공유 텍스트", "localStorage",
-    "https://hjj33776-lgtm.github.io/universal-rental/",
+    "https://rental.pickteller.com/",
 ]
 
 
@@ -156,7 +156,7 @@ def static_checks(html: str, rep: Report):
     rep.check(f'<meta property="og:url" content="{SITE_URL}">' in html, "정적: og:url = 배포 URL")
     rep.check(f'<meta property="og:image" content="{SITE_URL}assets/og.png">' in html, "정적: og:image = 배포 URL/assets/og.png")
     rep.check(f'<meta name="twitter:image" content="{SITE_URL}assets/og.png">' in html, "정적: twitter:image")
-    rep.check("rental.pickteller.com" not in html, "정적: 아직 연결 전 도메인(rental.pickteller.com) 미기재")
+    rep.check("hjj33776-lgtm.github.io" not in html, "정적: 구 github.io 주소 0")
     rep.check("https://customs.pickteller.com/" not in html.split("canonical")[1].split(">")[0], "정적: canonical 다른 도구 도메인 0")
     rep.check('http://' not in html.replace('http://www.w3.org', ''), "정적: http:// 링크 0")
     # 패밀리 바 20칩
@@ -396,7 +396,7 @@ def browser_checks(base: str, rep: Report, live: bool):
         pg.wait_for_timeout(1100)
 
         rep.check(not errs, "브라우저: 콘솔·페이지 오류 0", str(errs[:3]))
-        allowed_hosts = {"127.0.0.1", "cdn.jsdelivr.net", "hjj33776-lgtm.github.io"}
+        allowed_hosts = {"127.0.0.1", "cdn.jsdelivr.net", "rental.pickteller.com"}
         ext = hosts - allowed_hosts
         rep.check(not ext, "브라우저: 외부 요청은 웹폰트뿐", str(sorted(ext)))
 
