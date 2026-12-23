@@ -18,7 +18,7 @@ from brand_marks import mark  # noqa: E402
 SITE_URL = "https://rental.pickteller.com/"
 HERE = "rental"
 
-# 딸깍공방 패밀리 바 20칩(18개 도구 + 보편문턱 + 허브) — 2026-12-22 19개 사이트 전부 20칩으로 통일.
+# 딸깍공방 패밀리 바 21칩(20개 도구 + 허브) — 2026-12-24 20개 사이트 전부 21칩으로 통일.
 TOOLS = [
     ("tax", "환급시계", "tax", "TAXCLOCK"),
     ("forms", "서식자판기", "forms", "FORMS"),
@@ -39,6 +39,7 @@ TOOLS = [
     ("jeonse", "전세문턱", "jeonse", "JEONSE THRESHOLD"),
     ("customs", "직구통관체크", "customs", "CUSTOMS PASS"),
     ("rental", "보편문턱", "rental", "RENTAL THRESHOLD"),
+    ("alba", "알바보험돋보기", "alba", "ALBA INSURANCE"),
     ("hub", "딸깍공방", "pickteller.com", "PICKTELLER LAB"),
 ]
 
