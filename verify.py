@@ -161,7 +161,7 @@ def static_checks(html: str, rep: Report):
     rep.check('http://' not in html.replace('http://www.w3.org', ''), "정적: http:// 링크 0")
     # 패밀리 바 21칩
     fam = html.split('<nav class="pf-family"')[1].split("</nav>")[0] if '<nav class="pf-family"' in html else ""
-    rep.check(fam.count("pf-tool") == 21, "정적: 패밀리 바 21칩", str(fam.count("pf-tool")))
+    rep.check(fam.count("pf-tool") == 22, "정적: 패밀리 바 22칩", str(fam.count("pf-tool")))
     rep.check(fam.count("is-here") == 1 and "보편문턱 — 보편문턱" in fam, "정적: 패밀리 바 is-here 1개 = 보편문턱")
     for sub in ["tax", "forms", "quote", "payout", "seller", "homeshop", "care", "stay", "pension",
                 "chairstack", "benefit", "saju", "vitals", "imo", "exit", "lighthouse", "jeonse", "customs"]:
@@ -561,7 +561,7 @@ def browser_checks(base: str, rep: Report, live: bool):
         notice = txt(pg, "#notice")
         rep.check("정부·국토교통부·LH의 공식 서비스가 아닌 참고용 판정" in notice and "확인하지 못해" in notice and "추정" in notice and "2026년 기준" in notice,
                   "면책: 고지·미확인 항목 명시")
-        rep.check(pg.locator(".pf-family .pf-tool").count() == 21 and pg.locator(".pf-family .pf-tool.is-here").count() == 1, "패밀리 바: 21칩 · is-here 1개")
+        rep.check(pg.locator(".pf-family .pf-tool").count() == 22 and pg.locator(".pf-family .pf-tool.is-here").count() == 1, "패밀리 바: 22칩 · is-here 1개")
 
         # ── 글꼴 ──
         fam = pg.evaluate("getComputedStyle(document.body).fontFamily")
